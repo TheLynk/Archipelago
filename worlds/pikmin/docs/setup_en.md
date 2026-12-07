@@ -84,3 +84,6 @@ There are a few important quirks that must be observed when playing.
 
 ## Report Bugs
 You can report any issues [here](https://github.com/TheLynk/Archipelago/issues) or to [the Pikmin 1 Archipelago server thread](https://discord.com/channels/731205301247803413/1397286080184844390).
+
+## Special Thanks
+For the github decompilation project which was done on Pikmin 1: https://github.com/projectPiki/pikmin
