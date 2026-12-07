@@ -48,3 +48,6 @@ When the Pikmin locations option is enabled, each location is named after a colo
 - /debugdump - Dump every debug info at once, to attach when reporting a bug.
 - /debugwrites - Toggle logging of every RAM write made by the client.
 - /nowrites - Toggle blocking of every RAM write made by the client (diagnostic only).
+
+## Special Thanks
+For the github decompilation project which was done on Pikmin 1: https://github.com/projectPiki/pikmin
